@@ -74,7 +74,7 @@ When you start the server, it prints a monochrome side-by-side dashboard with a 
                This PC       :  https://localhost:8000
 
                Shared Folder :  .../shared_files
-               PIN Lock      :  ON (813813)
+               PIN Lock      :  ON (1234)
                Clear on Start:  OFF
 
   ── Live Activity ───────────────────────────────────────────────────────
