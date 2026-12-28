@@ -1,0 +1,8 @@
+{
+  "port": 8000,
+  "dir": "shared_files",
+  "pin": "",
+  "https": true,
+  "clear_on_start": false,
+  "min_free_mb": 100
+}

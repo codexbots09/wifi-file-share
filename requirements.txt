@@ -1,0 +1,2 @@
+# Optional — required only for HTTPS mode (--https / "https": true in config.json)
+cryptography>=42.0.0
